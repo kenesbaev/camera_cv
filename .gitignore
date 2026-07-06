@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+streamlit.log
+streamlit.err.log
+_runtime_uploaded_video.mp4
